@@ -1,1 +1,4 @@
 challenge.mat
+.venv/
+__pycache__/
+*.part
